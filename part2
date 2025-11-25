@@ -1,0 +1,18 @@
+# Створення багаторівневого словника subjects
+subjects = {
+    'science': {
+        'physics': ['nuclear physics', 'optics', 'thermodynamics'],
+        'computer science': {},
+        'biology': {}
+    },
+    'humanities': {},
+    'public': {}
+}
+
+# Виведення ключів вкладеного словника 'science'
+# Це покаже: dict_keys(['physics', 'computer science', 'biology'])
+print(subjects['science'].keys())
+
+# Виведення значення за ключем 'physics' всередині 'science'
+# Це покаже список: ['nuclear physics', 'optics', 'thermodynamics']
+print(subjects['science']['physics'])
